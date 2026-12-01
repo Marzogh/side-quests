@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Prajwal Bhattaram">
+  <meta name="description" content="Play maths games from Chips’nCode. Try your luck at the carnival, solve a museum mystery or escape an orbital station.">
+  <title>Side Quests | Chips’nCode</title>
+  <link rel="stylesheet" href="assets/arcade.css">
+</head>
+<body>
+  <header class="site-header layout">
+    <a class="wordmark" href="https://chipsncode.com/">Chips’nCode</a>
+    <button class="privacy-trigger" type="button" popovertarget="game-privacy">Game privacy</button>
+    <section class="privacy" id="game-privacy" popover aria-labelledby="privacy-title">
+      <h2 id="privacy-title">Game privacy</h2>
+      <p>Your first name, progress and scores are saved in this browser. Other people who use the same browser profile may be able to see your saved game.</p>
+      <p>A score slip downloads to your device. You choose whether to share it. The games do not send your name, progress or scores to Chips’nCode.</p>
+      <details>
+        <summary>Teacher mode</summary>
+        <p>Open a game address ending in <code>#teacher</code>. If you add it while the game is open, reload the page. Imported score slips and class standings are saved in that browser.</p>
+      </details>
+    </section>
+  </header>
+  <main class="layout">
+    <h1>Side Quests</h1>
+    <article class="feature" aria-labelledby="station-title">
+      <img src="assets/station.svg" width="1000" height="550" alt="An orbital station with solar arrays above a blue planet">
+      <div class="game-copy">
+        <p class="game-topic">Featured · Mixed maths</p>
+        <h2 id="station-title">Escape Protocol <span>Station Zero</span></h2>
+        <p class="game-description">Bring eight systems back online and reach the evacuation shuttle.</p>
+        <a class="play-feature" href="play/station-zero/">
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12-7.5z"/></svg>
+          Play Station Zero
+        </a>
+      </div>
+    </article>
+    <section class="shelf" aria-label="More games">
+      <article class="shelf-game" aria-labelledby="carnival-title">
+        <img src="assets/carnival.svg" width="530" height="300" alt="A Ferris wheel and carnival booths under a starry sky">
+        <div class="game-copy">
+          <p class="game-topic">Probability</p>
+          <h2 id="carnival-title">Beat the Carnival <span>Championship</span></h2>
+          <p class="game-description">Test your odds at the stalls and unlock the Grand Final.</p>
+          <a class="play-link" href="play/beat-the-carnival/" aria-label="Play Beat the Carnival">Play</a>
+        </div>
+      </article>
+      <article class="shelf-game" aria-labelledby="night-title">
+        <img src="assets/night.svg" width="620" height="350" alt="A glowing geometric fragment in a museum display">
+        <div class="game-copy">
+          <p class="game-topic">Geometry</p>
+          <h2 id="night-title">Night Shift <span>The Geometry Files</span></h2>
+          <p class="game-description">Use scale and transformations to recover a museum artefact.</p>
+          <a class="play-link" href="play/night-shift/" aria-label="Play Night Shift">Play</a>
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer class="site-footer layout">
+    <p>Games developed by <a href="https://chipsncode.com/about/">Prajwal Bhattaram</a></p>
+    <a href="LICENSE">MIT licence</a>
+  </footer>
+</body>
+</html>

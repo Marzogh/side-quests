@@ -1,38 +1,23 @@
 # Side Quests
 
-Side Quests is a collection of browser games developed by [Prajwal Bhattaram](https://chipsncode.com/about/) for learning maths and science through play.
+Side Quests is a little collection of games I've been developing for use in secondary school mathematics and science.
 
-[Play Side Quests](https://chipsncode.com/side-quests/)
+One of the things I wanted to do with these games was give students a chance to use some of the things they learn in class in rather different circumstances. If you're going to learn about probability, why not have a go at beating the odds at a carnival? And if you're learning about ecosystems and the cycling of matter, why not try building a self-sustaining settlement on another planet and see how well it works?
 
-## Games
+I've had quite a bit of fun building these games, particularly working out how much actual mathematics and science I could incorporate into them without getting in the way of the gameplay. While they're built around concepts from the Australian Curriculum, you certainly don't have to be a school student to enjoy playing them.
 
-- [Far Horizons: The Space Frontier](https://chipsncode.com/side-quests/play/far-horizons/) is the featured game. Pilot spacecraft, build settlements and explore beyond Earth.
-- [Escape Protocol: Station Zero](https://chipsncode.com/side-quests/play/station-zero/) uses geometry, probability and logic to bring an orbital station back online.
-- [Beat the Carnival: Championship](https://chipsncode.com/side-quests/play/beat-the-carnival/) puts probability to work at carnival stalls.
-- [Night Shift: The Geometry Files](https://chipsncode.com/side-quests/play/night-shift/) uses scale and transformations to solve a museum mystery.
+[**Play Side Quests**](https://chipsncode.com/side-quests/)
 
-## Play offline
+## A note for teachers
 
-Choose **Download HTML** beside any game on the arcade page, then open the saved file in your browser. Each game is a single HTML file and works offline. Keep using the same file path and browser profile to resume saved progress.
+The games are designed primarily for students in Years 8–10 and can be used for revision, consolidation or extension. They're free, run in a browser and require no accounts or software installations. They can also be downloaded for offline use, which may be particularly useful in schools where access to external websites is restricted.
 
-## Classroom use
+Progress and scores are saved locally in the player's browser. Students can download their score slips, and teachers can import these into a class scoreboard by opening the game with `#teacher` appended to its URL.
 
-First names, progress and scores are saved in the browser. Players can download and share their own score slips. Add `#teacher` to the end of a game's address, including when the game is opened from a local file, to import score slips and review class standings in that browser.
+Far Horizons also has a [Student Quick Start](https://chipsncode.com/side-quests/play/far-horizons/student-quick-start.html) and a [Teacher Guide](https://chipsncode.com/side-quests/play/far-horizons/teacher-guide.html), which I'd recommend having a look at before using it in class.
 
-Far Horizons has a [Student Quick Start](https://chipsncode.com/side-quests/play/far-horizons/student-quick-start.html) and a [Teacher Guide](https://chipsncode.com/side-quests/play/far-horizons/teacher-guide.html). Both are linked in the online game footer.
+## Using and adapting the games
 
-## Brand assets
+I've made the original game code and artwork available under the MIT License. If you're a teacher who would like to use or adapt any of these games for your own classes, please feel free to do so, keeping the original copyright and licence notices intact. Third-party fonts retain their respective licences.
 
-| Page | Asset directory |
-| --- | --- |
-| Side Quests | [`assets/brand/`](assets/brand/) |
-| Far Horizons: The Space Frontier | [`assets/games/far-horizons/`](assets/games/far-horizons/) |
-| Escape Protocol: Station Zero | [`assets/games/station-zero/`](assets/games/station-zero/) |
-| Beat the Carnival: Championship | [`assets/games/beat-the-carnival/`](assets/games/beat-the-carnival/) |
-| Night Shift: The Geometry Files | [`assets/games/night-shift/`](assets/games/night-shift/) |
-
-The arcade uses the wide and portrait Explorer banners with the revised Side Quests wordmark. All four games use their own cinematic artwork on the arcade page. The arcade and each game have their own SVG favicon, ICO fallback and Apple touch icon. Link previews use PNG Open Graph artwork, with a four-game collection image for the arcade and a separate image for each game.
-
-## Reuse
-
-The original arcade and game code and artwork are available under the [MIT License](LICENSE). Keep the copyright and licence notices with copies or substantial portions. Third-party fonts retain their own licences in [assets/fonts](assets/fonts/) or in the game HTML where they are embedded.
+This is a [Chips'nCode Project](https://chipsncode.com/).

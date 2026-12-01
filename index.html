@@ -37,23 +37,32 @@
   <main class="layout">
     <h1 class="arcade-title">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="assets/brand/logos/logo-horizontal-dark.svg">
-        <img src="assets/brand/logos/logo-horizontal-mono-dark.svg" width="1200" height="256" alt="Side Quests">
+        <source media="(max-width: 600px)" srcset="assets/brand/artwork/mobile-banner.webp" width="1200" height="1500">
+        <img src="assets/brand/artwork/hero-banner.webp" width="3200" height="1200" alt="Side Quests">
       </picture>
     </h1>
-    <article class="feature" aria-labelledby="station-title">
-      <img src="assets/games/station-zero/artwork/background-1280.webp" width="1280" height="720" alt="">
+    <article class="feature" aria-labelledby="far-horizons-title">
+      <img src="assets/games/far-horizons/artwork/background-1280.webp" width="1280" height="720" alt="">
       <div class="game-copy">
-        <p class="game-topic">Featured · Mixed maths</p>
-        <h2 id="station-title">Escape Protocol <span>Station Zero</span></h2>
-        <p class="game-description">Bring eight systems back online and reach the evacuation shuttle.</p>
-        <a class="play-feature" href="play/station-zero/">
+        <p class="game-topic">Featured · Science</p>
+        <h2 id="far-horizons-title">Far Horizons <span>The Space Frontier</span></h2>
+        <p class="game-description">Pilot spacecraft, build settlements and explore beyond Earth.</p>
+        <a class="play-feature" href="play/far-horizons/">
           <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12-7.5z"/></svg>
-          Play Station Zero
+          Play Far Horizons
         </a>
       </div>
     </article>
     <section class="shelf" aria-label="More games">
+      <article class="shelf-game" aria-labelledby="station-title">
+        <img src="assets/games/station-zero/artwork/background-1280.webp" width="1280" height="720" alt="">
+        <div class="game-copy">
+          <p class="game-topic">Mixed maths</p>
+          <h2 id="station-title">Escape Protocol <span>Station Zero</span></h2>
+          <p class="game-description">Bring eight systems back online and reach the evacuation shuttle.</p>
+          <a class="play-link" href="play/station-zero/" aria-label="Play Station Zero">Play</a>
+        </div>
+      </article>
       <article class="shelf-game" aria-labelledby="carnival-title">
         <img src="assets/games/beat-the-carnival/artwork/background-1280.webp" width="1280" height="720" alt="">
         <div class="game-copy">
@@ -70,15 +79,6 @@
           <h2 id="night-title">Night Shift <span>The Geometry Files</span></h2>
           <p class="game-description">Use scale and transformations to recover a museum artefact.</p>
           <a class="play-link" href="play/night-shift/" aria-label="Play Night Shift">Play</a>
-        </div>
-      </article>
-      <article class="shelf-game" aria-labelledby="far-horizons-title">
-        <img src="assets/games/far-horizons/artwork/cover-800.webp" width="800" height="450" alt="">
-        <div class="game-copy">
-          <p class="game-topic">Science</p>
-          <h2 id="far-horizons-title">Far Horizons <span>The Space Frontier</span></h2>
-          <p class="game-description">Pilot spacecraft, build settlements and explore beyond Earth.</p>
-          <a class="play-link" href="play/far-horizons/" aria-label="Play Far Horizons">Play</a>
         </div>
       </article>
     </section>

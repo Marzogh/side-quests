@@ -99,13 +99,7 @@ h1, h2 {
   text-wrap: balance;
 }
 
-.arcade-title {
-  margin-block: clamp(1.1rem, 3vw, 2rem) clamp(1.1rem, 3vw, 1.8rem);
-  font-size: clamp(3rem, 8vw, 5.55rem);
-  letter-spacing: -.052em;
-}
-
-.arcade-title img { width: min(100%, 35rem); }
+.arcade-title { margin-block: clamp(1.1rem, 3vw, 2rem); }
 
 img {
   display: block;
@@ -162,12 +156,12 @@ img {
 .play-feature:hover { text-decoration: underline; }
 
 .shelf {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   margin-top: clamp(1.45rem, 4vw, 2.25rem);
 }
 
 .shelf-game {
-  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  grid-template-rows: auto 1fr;
   align-items: start;
   gap: clamp(.75rem, 1.6vw, 1.25rem);
   padding-top: 1rem;
@@ -214,9 +208,12 @@ code { font-family: var(--mono); }
   font-size: .875rem;
 }
 
+@media (max-width: 760px) {
+  .shelf { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 @media (max-width: 650px) {
   .feature { grid-template-columns: 1fr; }
-  .shelf-game { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 460px) {

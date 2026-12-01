@@ -36,10 +36,13 @@
   </header>
   <main class="layout">
     <h1 class="arcade-title">
-      <picture>
-        <source media="(max-width: 600px)" srcset="assets/brand/artwork/mobile-banner.webp" width="1200" height="1500">
-        <img src="assets/brand/artwork/hero-banner.webp" width="3200" height="1200" alt="Side Quests">
-      </picture>
+      <img src="assets/brand/artwork/homepage-banner-1440.webp"
+           srcset="assets/brand/artwork/homepage-banner-640.webp 640w,
+                   assets/brand/artwork/homepage-banner-960.webp 960w,
+                   assets/brand/artwork/homepage-banner-1440.webp 1440w,
+                   assets/brand/artwork/homepage-banner-1916.webp 1916w"
+           sizes="(max-width: 1216px) 92vw, 1120px"
+           width="1916" height="821" fetchpriority="high" alt="Side Quests">
     </h1>
     <article class="feature" aria-labelledby="far-horizons-title">
       <img src="assets/games/far-horizons/artwork/background-1280.webp" width="1280" height="720" alt="">

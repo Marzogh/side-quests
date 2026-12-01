@@ -99,11 +99,13 @@ h1, h2 {
   text-wrap: balance;
 }
 
-h1 {
+.arcade-title {
   margin-block: clamp(1.1rem, 3vw, 2rem) clamp(1.1rem, 3vw, 1.8rem);
   font-size: clamp(3rem, 8vw, 5.55rem);
   letter-spacing: -.052em;
 }
+
+.arcade-title img { width: min(100%, 35rem); }
 
 img {
   display: block;

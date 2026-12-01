@@ -21,7 +21,7 @@ Names, progress and scores are saved in the browser. Score slips are files playe
 | Beat the Carnival: Championship | [`assets/games/beat-the-carnival/`](assets/games/beat-the-carnival/) | Browser icon, Apple touch icon and link preview |
 | Night Shift: The Geometry Files | [`assets/games/night-shift/`](assets/games/night-shift/) | Browser icon, Apple touch icon and link preview |
 
-Each directory contains `icons/`, `logos/` and `artwork/`. The link previews use the PNG Open Graph artwork. Alternate logos, icon sizes, covers, banners, backgrounds and promotional exports are available as standalone files. The original illustrations still appear on the arcade shelf.
+Each directory contains `icons/`, `logos/` and `artwork/`. The link previews use the PNG Open Graph artwork. Alternate logos, icon sizes, covers, banners, backgrounds and promotional exports are available as standalone files. The arcade uses the cinematic game artwork on its shelf and the four-game collection image for link previews.
 
 ## Reuse
 

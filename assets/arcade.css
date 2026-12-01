@@ -135,29 +135,28 @@ header {
   height: 17px;
 }
 
-.appearance {
-  display: flex;
-  align-items: center;
-  gap: 3px;
-}
-
-.appearance button {
+.theme-toggle {
   display: grid;
   place-items: center;
-  width: 42px;
-  height: 42px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
   border: 0;
-  border-bottom: 2px solid transparent;
   background: transparent;
   cursor: pointer;
 }
 
-.appearance button[aria-pressed=true] {
-  border-bottom-color: var(--action);
-  color: var(--action);
+.theme-toggle svg {
+  display: none;
 }
 
-.appearance button:hover {
+.theme-toggle[data-mode="light"] .icon-light,
+.theme-toggle[data-mode="dark"] .icon-dark,
+.theme-toggle[data-mode="system"] .icon-system {
+  display: block;
+}
+
+.theme-toggle:hover {
   color: var(--action);
 }
 
@@ -472,10 +471,6 @@ footer {
   .credits {
     gap: 0;
   }
-  .appearance button {
-    width: 40px;
-    height: 44px;
-  }
 }
 
 @media(prefers-reduced-motion:reduce) {
@@ -490,8 +485,5 @@ footer {
   }
   .year {
     border: 1px solid ButtonText;
-  }
-  .appearance button[aria-pressed=true] {
-    border-bottom: 2px solid Highlight;
   }
 }

@@ -1,7 +1,10 @@
 (() => {
   const root = document.documentElement;
   const key = 'theme';
+  const nextMode = { light: 'dark', dark: 'system', system: 'light' };
+  const label = { light: 'Light', dark: 'Dark', system: 'System' };
   const explicitTheme = mode => mode === 'light' || mode === 'dark';
+  let toggle;
 
   function readTheme() {
     try {
@@ -18,9 +21,12 @@
     } else {
       delete root.dataset.theme;
     }
-    document.querySelectorAll('.appearance [data-mode]').forEach(control => {
-      control.setAttribute('aria-pressed', String(control.dataset.mode === mode));
-    });
+    if (toggle) {
+      toggle.dataset.mode = mode;
+      const text = `Appearance: ${label[mode]}. Switch to ${label[nextMode[mode]]}`;
+      toggle.setAttribute('aria-label', text);
+      toggle.title = text;
+    }
   }
 
   applyTheme(readTheme());
@@ -35,21 +41,20 @@
   });
 
   document.addEventListener('DOMContentLoaded', () => {
+    toggle = document.querySelector('.theme-toggle');
     applyTheme(readTheme());
-    document.querySelectorAll('.appearance [data-mode]').forEach(control => {
-      control.addEventListener('click', () => {
-        const mode = control.dataset.mode;
-        applyTheme(mode);
-        try {
-          if (explicitTheme(mode)) {
-            localStorage.setItem(key, mode);
-          } else {
-            localStorage.removeItem(key);
-          }
-        } catch {
-          // The controls still apply the theme when browser storage is unavailable.
+    toggle.addEventListener('click', () => {
+      const mode = nextMode[toggle.dataset.mode];
+      applyTheme(mode);
+      try {
+        if (explicitTheme(mode)) {
+          localStorage.setItem(key, mode);
+        } else {
+          localStorage.removeItem(key);
         }
-      });
+      } catch {
+        // The control still applies the theme when browser storage is unavailable.
+      }
     });
 
     const grid = document.querySelector('.games');

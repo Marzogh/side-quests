@@ -18,19 +18,58 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Side Quests with the compass emblem and artwork from all four games">
   <meta name="twitter:card" content="summary_large_image">
-  <script src="assets/arcade.js?v=appearance"></script>
-  <link rel="stylesheet" href="assets/arcade.css?v=appearance">
+  <script src="assets/arcade.js?v=site-header"></script>
+  <link rel="stylesheet" href="assets/arcade.css?v=site-header">
   <script defer src="assets/analytics.js" data-analytics-page="/side-quests/"></script>
 </head>
 <body>
-  <header class="wrap">
-    <a class="parent" href="https://chipsncode.com/" title="Back to Chips’nCode"><svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24" width="20"><path d="M19 12H5m7-7-7 7 7 7"></path></svg> Chips’nCode</a>
-    <button class="theme-toggle" type="button" data-mode="system" aria-label="Appearance: System. Switch to Light" title="Appearance: System. Switch to Light">
-      <svg class="icon-light" aria-hidden="true" height="18" viewBox="0 0 24 24" width="18"><path d="M12 18a6 6 0 1 1 0-12 6 6 0 0 1 0 12Zm0-14a1 1 0 0 1 1-1h0a1 1 0 1 1-2 0h0a1 1 0 0 1 1 1Zm0 19a1 1 0 0 1 1 1h0a1 1 0 1 1-2 0h0a1 1 0 0 1 1-1ZM4 13a1 1 0 0 1-1-1h0a1 1 0 1 1 2 0h0a1 1 0 0 1-1 1Zm19 0a1 1 0 0 1-1-1h0a1 1 0 1 1 2 0h0a1 1 0 0 1-1 1ZM6.22 6.22a1 1 0 0 1-1.41 0h0a1 1 0 1 1 1.41-1.41h0a1 1 0 0 1 0 1.41Zm12.98 12.98a1 1 0 0 1-1.41 0h0a1 1 0 1 1 1.41-1.41h0a1 1 0 0 1 0 1.41ZM6.22 17.78a1 1 0 0 1 0 1.41h0a1 1 0 1 1-1.41-1.41h0a1 1 0 0 1 1.41 0Zm12.98-12.98a1 1 0 0 1 0 1.41h0a1 1 0 1 1-1.41-1.41h0a1 1 0 0 1 1.41 0Z" fill="currentColor"></path></svg>
-      <svg class="icon-dark" aria-hidden="true" height="20" viewBox="0 0 24 24" width="20"><path d="M21.752 15.002A9.718 9.718 0 0 1 18 15.75C12.615 15.75 8.25 11.385 8.25 6c0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 2.25 11.25c0 5.385 4.365 9.75 9.75 9.75a9.753 9.753 0 0 0 9.752-5.998Z" fill="currentColor"></path></svg>
-      <svg class="icon-system" aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24" width="20"><rect height="13" rx="1.5" width="18" x="3" y="4"></rect><path d="M8 21h8m-4-4v4"></path></svg>
-    </button>
-  </header>
+  <header class="chips-header">
+  <div class="chips-header-inner">
+    <div class="brand">
+      <a href="https://chipsncode.com/" class="brand-link" aria-label="Chips’nCode home">
+        <img class="brand-mark" src="assets/brand/logos/chipsncode-mark.webp" alt="" width="40" height="40">
+        <span>Chips’nCode</span>
+      </a>
+    </div>
+
+    <nav class="main-nav" aria-label="Primary">
+      <a href="https://chipsncode.com/">Home</a>
+      <a href="https://chipsncode.com/notebook">Notebook</a>
+      <a href="https://chipsncode.com/poetry">Poetry</a>
+      <a href="https://chipsncode.com/projects">Projects</a>
+      <a href="./" aria-current="page">Side Quests</a>
+      <a href="https://chipsncode.com/docs">Documentation</a>
+      <a href="https://chipsncode.com/tools">Tools</a>
+      <a href="https://chipsncode.com/astrophotography">Astrophotography</a>
+      <a href="https://chipsncode.com/about">About</a>
+    </nav>
+
+    <div class="social-links" aria-label="Site utilities">
+      <button class="theme-toggle" type="button" data-mode="system" aria-label="Appearance: System. Switch to Light">
+        <svg class="icon-light" viewBox="0 0 24 24" aria-hidden="true" width="18" height="18">
+          <path fill="currentColor" d="M12 18a6 6 0 1 1 0-12 6 6 0 0 1 0 12Zm0-14a1 1 0 0 1 1-1h0a1 1 0 1 1-2 0h0a1 1 0 0 1 1 1Zm0 19a1 1 0 0 1 1 1h0a1 1 0 1 1-2 0h0a1 1 0 0 1 1-1ZM4 13a1 1 0 0 1-1-1h0a1 1 0 1 1 2 0h0a1 1 0 0 1-1 1Zm19 0a1 1 0 0 1-1-1h0a1 1 0 1 1 2 0h0a1 1 0 0 1-1 1ZM6.22 6.22a1 1 0 0 1-1.41 0h0a1 1 0 1 1 1.41-1.41h0a1 1 0 0 1 0 1.41Zm12.98 12.98a1 1 0 0 1-1.41 0h0a1 1 0 1 1 1.41-1.41h0a1 1 0 0 1 0 1.41ZM6.22 17.78a1 1 0 0 1 0 1.41h0a1 1 0 1 1-1.41-1.41h0a1 1 0 0 1 1.41 0Zm12.98-12.98a1 1 0 0 1 0 1.41h0a1 1 0 1 1-1.41-1.41h0a1 1 0 0 1 1.41 0Z"/>
+        </svg>
+        <svg class="icon-dark" viewBox="0 0 24 24" aria-hidden="true" width="20" height="20">
+          <path
+            fill="currentColor"
+            d="M21.752 15.002A9.718 9.718 0 0 1 18 15.75C12.615 15.75 8.25 11.385 8.25 6c0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 2.25 11.25c0 5.385 4.365 9.75 9.75 9.75a9.753 9.753 0 0 0 9.752-5.998Z"
+          />
+        </svg>
+        <svg class="icon-system" viewBox="0 0 24 24" aria-hidden="true" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="4" width="18" height="13" rx="2" />
+          <path d="M12 17v4m-4 0h8" />
+        </svg>
+      </button>
+
+      <a href="https://github.com/Marzogh/Marzogh.github.io" target="_blank" rel="noopener" aria-label="View source on GitHub">
+        <span class="sr">GitHub</span>
+        <svg viewBox="0 0 16 16" aria-hidden="true" width="20" height="20">
+          <path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z" />
+        </svg>
+      </a>
+    </div>
+  </div>
+</header>
   <main class="wrap">
     <h1 class="hero"><span class="sr">Side Quests</span><img alt="" class="banner" fetchpriority="high" height="821" sizes="(max-width:720px) calc(100vw - 36px), (max-width:1315px) 90vw, 1184px" src="assets/brand/artwork/homepage-banner-1440.webp"
       srcset="assets/brand/artwork/homepage-banner-640.webp 640w, assets/brand/artwork/homepage-banner-960.webp 960w, assets/brand/artwork/homepage-banner-1440.webp 1440w, assets/brand/artwork/homepage-banner-1916.webp 1916w" width="1916"/></h1>

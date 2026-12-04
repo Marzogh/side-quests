@@ -1,4 +1,11 @@
 @font-face {
+  font-family: Atkinson;
+  src: url("https://chipsncode.com/fonts/atkinson-bold.woff") format("woff");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
   font-family: IM Fell English;
   src: url("fonts/im-fell-english.ttf") format("truetype");
   font-display: swap;
@@ -114,7 +121,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible {
   border: 0;
 }
 
-header {
+header.wrap {
   min-height: 62px;
   display: flex;
   align-items: center;
@@ -158,6 +165,129 @@ header {
 
 .theme-toggle:hover {
   color: var(--action);
+}
+
+.chips-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--paper);
+  background: color-mix(in srgb, var(--paper) 94%, transparent);
+  backdrop-filter: blur(14px);
+  font: 700 17.5px/1.7 Atkinson, system-ui, sans-serif;
+}
+
+.chips-header-inner {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-areas: "brand nav utilities";
+  align-items: center;
+  column-gap: clamp(1.5rem, 3vw, 3rem);
+  min-height: 78px;
+  width: min(1320px, calc(100% - 48px));
+  margin-inline: auto;
+  padding-block: 10px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.chips-header .brand {
+  grid-area: brand;
+}
+
+.chips-header .brand-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-size: 1.05rem;
+  letter-spacing: -0.025em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.chips-header .brand-mark {
+  display: block;
+  object-fit: cover;
+}
+
+.chips-header .main-nav {
+  grid-area: nav;
+  display: flex;
+  align-items: center;
+  justify-content: safe end;
+  gap: clamp(0.8rem, 1.25vw, 1.45rem);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.chips-header .main-nav a {
+  padding-block: 8px;
+  border-bottom: 1px solid transparent;
+  color: var(--muted);
+  font-size: 0.82rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.chips-header .main-nav a:hover,
+.chips-header .main-nav a[aria-current="page"] {
+  color: var(--ink);
+}
+
+.chips-header .main-nav a[aria-current="page"] {
+  border-bottom-color: var(--action);
+}
+
+.chips-header .main-nav a:focus-visible {
+  outline-offset: -2px;
+}
+
+.chips-header .social-links {
+  grid-area: utilities;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.chips-header .social-links a,
+.chips-header .theme-toggle {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  color: var(--muted);
+}
+
+.chips-header .social-links a:hover,
+.chips-header .theme-toggle:hover {
+  border-color: var(--rule);
+  color: var(--ink);
+}
+
+@media (max-width: 1180px) {
+  .chips-header-inner {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "brand utilities" "nav nav";
+    row-gap: 0.45rem;
+  }
+
+  .chips-header .main-nav {
+    justify-content: flex-start;
+    gap: 18px;
+  }
+}
+
+@media (max-width: 520px) {
+  .chips-header-inner {
+    width: calc(100% - 28px);
+  }
+}
+
+@media (forced-colors: active) {
+  .chips-header .main-nav a[aria-current="page"] {
+    border-bottom-color: LinkText;
+  }
 }
 
 .hero {
@@ -445,7 +575,7 @@ footer {
 }
 
 @media(max-width:720px) {
-  header {
+  header.wrap {
     min-height: 56px;
   }
   .wrap {

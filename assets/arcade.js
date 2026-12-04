@@ -29,6 +29,15 @@
     }
   }
 
+  function positionNav() {
+    const nav = document.querySelector('.chips-header .main-nav');
+    const current = nav?.querySelector('[aria-current="page"]');
+    if (!current || nav.scrollWidth <= nav.clientWidth) return;
+
+    const offset = current.getBoundingClientRect().left - nav.getBoundingClientRect().left;
+    nav.scrollLeft += offset - (nav.clientWidth - current.offsetWidth) / 2;
+  }
+
   applyTheme(readTheme());
 
   window.addEventListener('storage', event => {
@@ -64,5 +73,9 @@
       [games[index], games[other]] = [games[other], games[index]];
     }
     grid.append(...games);
+
+    positionNav();
+    document.fonts?.ready.then(positionNav);
+    window.addEventListener('resize', positionNav, { passive: true });
   });
 })();

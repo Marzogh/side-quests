@@ -8215,6 +8215,7 @@ function newPlayer(name) {
     db.active = q.id;
     p = q;
     save();
+    window.sideQuestsAnalytics?.track('new-game');
     return q
 }
 
@@ -9927,6 +9928,7 @@ function scoreScreen() {
     $('copySlip').onclick = async () => {
         try {
             await navigator.clipboard.writeText($('slip').value);
+            window.sideQuestsAnalytics?.track('score-slip-export');
             $('copyMsg').textContent = 'Copied. Paste it into your email.'
         } catch (e) {
             $('slip').focus();
@@ -9934,7 +9936,10 @@ function scoreScreen() {
             $('copyMsg').textContent = 'Selected. Press Ctrl+C or Command+C.'
         }
     };
-    $('downloadSlip').onclick = () => download('far-horizons-' + EDITION + '-score-' + q.number + '.txt', scoreSlip(q), 'text/plain')
+    $('downloadSlip').onclick = () => {
+        download('far-horizons-' + EDITION + '-score-' + q.number + '.txt', scoreSlip(q), 'text/plain');
+        window.sideQuestsAnalytics?.track('score-slip-export');
+    }
 }
 
 /**
@@ -12753,6 +12758,7 @@ function newPlayer(name) {
     db.active = q.id;
     p = q;
     save();
+    window.sideQuestsAnalytics?.track('new-game');
     return q
 }
 
@@ -16182,7 +16188,8 @@ function entry() {
                 q.flightGuide.done = [...new Set([...q.flightGuide.done, 'menu', 'scoreIntro', 'save', 'saveExit'])];
             }
             db.players.push(q);
-            resumeMode(q)
+            resumeMode(q);
+            window.sideQuestsAnalytics?.track('save-import');
         } catch (e) {
             console.warn('Expedition import failed:', e);
             $('entryMsg').textContent = 'Could not open expedition. Choose a Far Horizons expedition file, or try another saved copy.'
@@ -16372,6 +16379,7 @@ function flightFinish() {
         award('first_flight');
         p.campaignDone = true;
         save();
+        window.sideQuestsAnalytics?.track('game-complete');
         render();
     }
     ftClear();
@@ -16401,7 +16409,8 @@ function flightModeChoice() {
                 copy = flightHandover(old, mode);
             old.campaignDone = true;
             db.players.push(copy);
-            resumeMode(copy)
+            resumeMode(copy);
+            window.sideQuestsAnalytics?.track('new-game');
         };
     $('flightReplay').onclick = () => {
         if (confirm('Begin First Flight again? Your completed campaign remains saved.')) {

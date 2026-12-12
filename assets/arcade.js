@@ -67,12 +67,14 @@
     });
 
     const grid = document.querySelector('.games');
-    const games = Array.from(grid.children);
-    for (let index = games.length - 1; index > 0; index--) {
-      const other = Math.floor(Math.random() * (index + 1));
-      [games[index], games[other]] = [games[other], games[index]];
+    if (grid) {
+      const games = Array.from(grid.children);
+      for (let index = games.length - 1; index > 0; index--) {
+        const other = Math.floor(Math.random() * (index + 1));
+        [games[index], games[other]] = [games[other], games[index]];
+      }
+      grid.append(...games);
     }
-    grid.append(...games);
 
     positionNav();
     document.fonts?.ready.then(positionNav);
